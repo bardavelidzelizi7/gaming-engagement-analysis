@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="286" viewBox="0 0 780 286" role="img" aria-labelledby="title desc">
+<title id="title">Engagement classification accuracy</title>
+<desc id="desc">Held-out test accuracy by model, on a scale from zero to one hundred percent.</desc>
+<rect width="780" height="286" rx="18" fill="#111d34"/>
+<g font-family="system-ui, sans-serif" fill="#e6eefc">
+<text x="28" y="40" font-size="23" font-weight="700">Engagement classification accuracy</text>
+<text x="28" y="66" font-size="14" fill="#a8b8d4">Held-out test set · 8,007 player records</text>
+<text x="28" y="113" font-size="15">Logistic Regression</text>
+<rect x="188" y="96" width="510" height="24" rx="5" fill="#273653"/>
+<rect x="188" y="96" width="417.4" height="24" rx="5" fill="#93a4bf"/>
+<text x="707" y="113" font-size="15">81.84%</text>
+<text x="28" y="161" font-size="15">Decision Tree</text>
+<rect x="188" y="144" width="510" height="24" rx="5" fill="#273653"/>
+<rect x="188" y="144" width="442.0" height="24" rx="5" fill="#8aaafa"/>
+<text x="707" y="161" font-size="15">86.67%</text>
+<text x="28" y="209" font-size="15">Neural Network</text>
+<rect x="188" y="192" width="510" height="24" rx="5" fill="#273653"/>
+<rect x="188" y="192" width="467.3" height="24" rx="5" fill="#63e6be"/>
+<text x="707" y="209" font-size="15">91.63%</text>
+<text x="188" y="263" text-anchor="middle" font-size="13" fill="#a8b8d4">0%</text>
+<text x="315.5" y="263" text-anchor="middle" font-size="13" fill="#a8b8d4">25%</text>
+<text x="443" y="263" text-anchor="middle" font-size="13" fill="#a8b8d4">50%</text>
+<text x="570.5" y="263" text-anchor="middle" font-size="13" fill="#a8b8d4">75%</text>
+<text x="698" y="263" text-anchor="middle" font-size="13" fill="#a8b8d4">100%</text>
+</g></svg>
